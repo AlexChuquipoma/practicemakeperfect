@@ -1,0 +1,19 @@
+# Excluimos archivos que no deben entrar en el contexto de build de Docker
+
+# Clases compiladas locales (el build se hace dentro del contenedor)
+target/
+
+# Archivos de sistema macOS
+.DS_Store
+
+# Git
+.git
+.gitignore
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Logs
+*.log
